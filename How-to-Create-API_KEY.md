@@ -15,5 +15,5 @@ Gemini API_KEY required for using the MinecraftAI features. Here is how to creat
 <img wwidth="1280" height="720" alt="API_KEY instruction" src="https://github.com/user-attachments/assets/b7aad094-f766-4f48-8aaa-411733b63004" />
 9. And paste it to API_KEY configuration
 
-This instructions were created on August 12, 2026.
+This instructions were created on September 04, 2026.
 Any changes may occur at any time.
